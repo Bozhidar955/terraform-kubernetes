@@ -14,3 +14,11 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
